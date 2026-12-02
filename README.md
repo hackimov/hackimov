@@ -12,8 +12,6 @@
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hackimov&theme=dracula&hide_border=true&layout=compact&langs_count=8" height="180" alt="Top Languages"/>
 </div>
 
----
-
 # `$ whoami`
 
 **PHP · Laravel · Golang · Flutter/Dart** — backend-first engineer with a systems mindset.  
