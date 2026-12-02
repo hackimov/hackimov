@@ -1,9 +1,9 @@
-<div align="center">
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2200&pause=800&color=00FF41&center=true&vCenter=true&width=760&lines=Hi+there%2C+I%27m+Alexander+Khakimov;Backend+Engineer+%F0%9F%92%BB;PHP+%C2%B7+Laravel+%C2%B7+Golang+%C2%B7+Flutter;Building+my+startup+yarx.ru+%F0%9F%9A%80;Open+to+remote+roles+%F0%9F%93%A9)](https://git.io/typing-svg)
- 
-<br>
-<img src="assets/vibecoder-passport.svg" width="720" alt="Vibecoder Passport — Alexander Khakimov"/>
-</div>
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=2200&amp;pause=800&amp;color=00FF41&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Hi+there%2C+I%27m+Alexander+Khakimov;Backend+Engineer+%F0%9F%92%BB;PHP+%C2%B7+Laravel+%C2%B7+Golang+%C2%B7+Flutter;Building+my+startup+yarx.ru+%F0%9F%9A%80;Open+to+remote+roles+%F0%9F%93%A9" alt="Typing SVG"/></a>
+</p>
+<p align="center">
+  <img src="assets/vibecoder-passport.svg" width="720" alt="Vibecoder Passport — Alexander Khakimov"/>
+</p>
 # `$ whoami`
  
 **PHP · Laravel · Golang · Flutter/Dart** — backend-first engineer with a systems mindset.
@@ -13,12 +13,12 @@ Currently bootstrapping **[yarx.ru](https://yarx.ru)** — my own startup.
  
 ---
  
-<div align="center">
-<!-- Generated daily by .github/workflows/update-cards.yml -->
-<img src="profile/stats.svg" height="180" alt="GitHub Stats"/>
-<img src="https://streak-stats.demolab.com/?user=hackimov&theme=dracula&hide_border=true" height="180" alt="Streak"/>
-<img src="profile/top-langs.svg" height="180" alt="Top Languages"/>
-</div>
+<!-- stats.svg and top-langs.svg are regenerated daily by .github/workflows/update-cards.yml -->
+<p align="center">
+  <img src="profile/stats.svg" height="180" alt="GitHub Stats"/>
+  <img src="https://streak-stats.demolab.com/?user=hackimov&amp;theme=dracula&amp;hide_border=true" height="180" alt="Streak"/>
+  <img src="profile/top-langs.svg" height="180" alt="Top Languages"/>
+</p>
 ---
  
 ## `$ history | grep work`
@@ -34,17 +34,16 @@ Currently bootstrapping **[yarx.ru](https://yarx.ru)** — my own startup.
  
 ## `$ cat tech_stack.yaml`
  
-<div align="center">
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white)
- 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&amp;logo=laravel&amp;logoColor=white" alt="Laravel"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Apache%20Kafka-000000?style=for-the-badge&amp;logo=apachekafka&amp;logoColor=white" alt="Kafka"/>
+</p>
 <details>
 <summary>Full tech stack</summary>
 ```yaml
@@ -106,15 +105,15 @@ drwxr-xr-x  fintech-edi/      <- electronic document interchange system
  
 ## `$ ping me`
  
-[![Telegram](https://img.shields.io/badge/Telegram-@xxlid-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xxlid)
-[![Profile Views](https://komarev.com/ghpvc/?username=hackimov&color=00FF41&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/hackimov/hackimov)
- 
+<p>
+  <a href="https://t.me/xxlid"><img src="https://img.shields.io/badge/Telegram-@xxlid-2CA5E0?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram"/></a>
+  <a href="https://github.com/hackimov/hackimov"><img src="https://komarev.com/ghpvc/?username=hackimov&amp;color=00FF41&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile Views"/></a>
+</p>
 **building:** yarx.ru // **going deeper into:** Golang // **open to:** remote roles
  
 > *"I go deep into the domain, not just the code."*
  
 ---
  
-<div align="center">
-  <i>Thanks for stopping by! 👾</i>
-</div>
+<p align="center"><i>Thanks for stopping by! 👾</i></p>
+ 
