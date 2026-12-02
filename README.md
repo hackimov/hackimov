@@ -17,9 +17,9 @@ Currently bootstrapping **[yarx.ru](https://yarx.ru)** — my own startup.
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hackimov&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" height="180" alt="GitHub Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=hackimov&theme=dracula&hide_border=true&include_all_commits=true&show_icons=true" height="180" alt="GitHub Stats"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hackimov&theme=dracula&hide_border=true" height="180" alt="Streak"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hackimov&theme=dracula&hide_border=true&layout=compact&langs_count=8" height="180" alt="Top Languages"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hackimov&theme=dracula&hide_border=true&layout=compact&langs_count=8" height="180" alt="Top Languages"/>
 </div>
 
 ---
