@@ -1,13 +1,16 @@
 <div align="center">
 
-  <!-- Typing animation -->
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Monofett&size=26&duration=1800&pause=700&color=00FF41&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Alexander+Khakimov;Backend+Engineer+%F0%9F%92%BB;PHP+%C2%B7+Laravel+%C2%B7+Golang+%C2%B7+Flutter;Building+my+startup+yarx.ru+%F0%9F%9A%80;Open+to+remote+roles+%F0%9F%93%A9)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2200&pause=800&color=00FF41&center=true&vCenter=true&width=760&lines=Hi+there%2C+I%27m+Alexander+Khakimov;Backend+Engineer+%F0%9F%92%BB;PHP+%C2%B7+Laravel+%C2%B7+Golang+%C2%B7+Flutter;Building+my+startup+yarx.ru+%F0%9F%9A%80;Open+to+remote+roles+%F0%9F%93%A9)](https://git.io/typing-svg)
+
+<br>
+
+<img src="assets/vibecoder-passport.svg" width="720" alt="Паспорт вайбкодера — Alexander Khakimov"/>
 
 </div>
 
 # `$ whoami`
 
-**PHP · Laravel · Golang · Flutter/Dart** — backend-first engineer with a systems mindset.  
+**PHP · Laravel · Golang · Flutter/Dart** — backend-first engineer with a systems mindset.
 I build things that scale, lead teams that ship, and care deeply about clean architecture.
 
 Currently bootstrapping **[yarx.ru](https://yarx.ru)** — my own startup.
@@ -15,25 +18,27 @@ Currently bootstrapping **[yarx.ru](https://yarx.ru)** — my own startup.
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hackimov&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" height="180" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hackimov&theme=dracula&hide_border=true" height="180" alt="Streak"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hackimov&theme=dracula&hide_border=true&layout=compact&langs_count=8" height="180" alt="Top Languages"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=hackimov&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" height="180" alt="GitHub Stats"/>
+<img src="https://streak-stats.demolab.com/?user=hackimov&theme=dracula&hide_border=true" height="180" alt="Streak"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hackimov&theme=dracula&hide_border=true&layout=compact&langs_count=8" height="180" alt="Top Languages"/>
+
 </div>
 
 ---
 
 ## `$ history | grep work`
 
-| Role                  | Company                          | Period     | Scope |
-|-----------------------|----------------------------------|------------|-------|
-| Team Lead, Backend    | LIMÉ (fashion retail, Moscow)    | 2024–2025 | ECOM platform · team management · backend delivery ownership |
-| Tech Lead             | Azbuka Vkusa (premium grocery)   | 2022–2024 | B2B mobile app backend · architecture · SRE · cross-team |
-| Senior Developer      | Vsemayki (print-on-demand)       | 2021–2022 | microservices · ECOM · delivery pipeline |
-| Team Lead             | Micros Development (Tashkent)    | 2018–2021 | FINTECH · EDI systems · core architecture |
+| Role               | Company                         | Period    | Scope                                                        |
+|--------------------|---------------------------------|-----------|--------------------------------------------------------------|
+| Team Lead, Backend | LIMÉ (fashion retail, Moscow)   | 2024–2025 | ECOM platform · team management · backend delivery ownership |
+| Tech Lead          | Azbuka Vkusa (premium grocery)  | 2022–2024 | B2B mobile app backend · architecture · SRE · cross-team     |
+| Senior Developer   | Vsemayki (print-on-demand)      | 2021–2022 | microservices · ECOM · delivery pipeline                     |
+| Team Lead          | Micros Development (Tashkent)   | 2018–2021 | FINTECH · EDI systems · core architecture                    |
 
 ---
 
-## `$ cat tech_stack.yaml` (quick view)
+## `$ cat tech_stack.yaml`
 
 <div align="center">
 
@@ -51,44 +56,49 @@ Currently bootstrapping **[yarx.ru](https://yarx.ru)** — my own startup.
 <details>
 <summary>Full tech stack</summary>
 
-    languages:
-      primary:   [ PHP, Golang ]
-      frontend:  [ Dart / Flutter ]
-      query:     [ SQL ]
+```yaml
+languages:
+  primary:  [PHP, Golang]
+  frontend: [Dart / Flutter]
+  query:    [SQL]
 
-    frameworks:
-      - Laravel
+frameworks:
+  - Laravel
 
-    databases:
-      - PostgreSQL
-      - MySQL
-      - Redis
-      - ClickHouse
-      - Firebird
+databases:
+  - PostgreSQL
+  - MySQL
+  - Redis
+  - ClickHouse
+  - Firebird
 
-    infra:
-      containers:  [ Docker, Kubernetes ]
-      web:         [ Nginx, Apache ]
-      messaging:   [ RabbitMQ, Apache Kafka ]
-      auth:        [ OAuth 2.0 ]
-      protocols:   [ WebSocket (ws/wss), REST ]
+infra:
+  containers: [Docker, Kubernetes]
+  web:        [Nginx, Apache]
+  messaging:  [RabbitMQ, Apache Kafka]
+  auth:       [OAuth 2.0]
+  protocols:  [WebSocket (ws/wss), REST]
 
-    observability:
-      - Prometheus + Grafana
-      - Elastic Search + Kibana
-      - Zabbix
+observability:
+  - Prometheus + Grafana
+  - Elasticsearch + Kibana
+  - Zabbix
 
-    principles:   [ SOLID, GRASP, DRY, KISS, PSR-12 ]
+principles: [SOLID, GRASP, DRY, KISS, PSR-12]
+```
+
 </details>
 
 ---
 
 ## `$ ls -la projects/`
 
-    drwxr-xr-x  yarx.ru/          ← my startup
-    drwxr-xr-x  ecom-platform/    ← retail backend at scale
-    drwxr-xr-x  b2b-mobile-api/   ← internal ops app backend
-    drwxr-xr-x  fintech-edi/      ← electronic document interchange system
+```text
+drwxr-xr-x  yarx.ru/          <- my startup
+drwxr-xr-x  ecom-platform/    <- retail backend at scale
+drwxr-xr-x  b2b-mobile-api/   <- internal ops app backend
+drwxr-xr-x  fintech-edi/      <- electronic document interchange system
+```
 
 > **[yarx.ru](https://yarx.ru)** — my current main project.
 
@@ -96,11 +106,11 @@ Currently bootstrapping **[yarx.ru](https://yarx.ru)** — my own startup.
 
 ## `$ cat soft_skills.txt`
 
-- ✅ I explain complex things in simple words  
-- ✅ I delegate taking into account both technical and soft skills  
-- ✅ I give honest and constructive feedback  
-- ✅ I help the team grow  
-- ✅ I maintain a calm and friendly atmosphere even under deadlines  
+- ✅ I explain complex things in simple words
+- ✅ I delegate taking into account both technical and soft skills
+- ✅ I give honest and constructive feedback
+- ✅ I help the team grow
+- ✅ I maintain a calm and friendly atmosphere even under deadlines
 - ✅ I always deliver on time and take responsibility for the result
 
 ---
@@ -110,7 +120,7 @@ Currently bootstrapping **[yarx.ru](https://yarx.ru)** — my own startup.
 [![Telegram](https://img.shields.io/badge/Telegram-@xxlid-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xxlid)
 [![Profile Views](https://komarev.com/ghpvc/?username=hackimov&color=00FF41&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/hackimov/hackimov)
 
-**currently learning:** Golang // **building:** yarx.ru // **open to:** remote roles
+**building:** yarx.ru // **going deeper into:** Golang // **open to:** remote roles
 
 > *"I go deep into the domain, not just the code."*
 
