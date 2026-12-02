@@ -7,19 +7,19 @@
 
 </div>
 
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hackimov&theme=dracula&hide_border=true" height="180" alt="Streak"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hackimov&theme=dracula&hide_border=true&layout=compact&langs_count=8" height="180" alt="Top Languages"/>
+</div>
+
+---
+
 # `$ whoami`
 
 **PHP · Laravel · Golang · Flutter/Dart** — backend-first engineer with a systems mindset.  
 I build things that scale, lead teams that ship, and care deeply about clean architecture.
 
 Currently bootstrapping **[yarx.ru](https://yarx.ru)** — my own startup.
-
----
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hackimov&theme=dracula&hide_border=true" height="180" alt="Streak"/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hackimov&theme=dracula&hide_border=true&layout=compact&langs_count=8" height="180" alt="Top Languages"/>
-</div>
 
 ---
 
