@@ -13,6 +13,7 @@
       <path d="M0 12 Q6 0 12 12 T24 12" fill="none" stroke="#9db2ff" stroke-opacity="0.35" stroke-width="1"/>
     </pattern>
     <clipPath id="photoClip"><rect x="40" y="130" width="230" height="300" rx="22"/></clipPath>
+      <clipPath id="cardClip"><rect x="4" y="4" width="952" height="612" rx="34"/></clipPath>
   </defs>
 
   <!-- card -->
@@ -73,7 +74,8 @@
   <!-- middle column -->
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="305" y="146" font-size="14" font-weight="700" fill="#34479a">FULL NAME / NICK</text>
-    <text x="305" y="178" font-size="30" font-weight="800" fill="#16204a">Alexander Khakimov</text>
+    <!-- FIX: name fits column (textLength guarantees it never reaches x=640) -->
+    <text x="305" y="178" font-size="26" font-weight="800" fill="#16204a" textLength="290" lengthAdjust="spacingAndGlyphs">Alexander Khakimov</text>
     <text x="305" y="204" font-size="17" fill="#34479a" font-family="Menlo, Consolas, monospace">@hackimov</text>
 
     <text x="305" y="240" font-size="14" font-weight="700" fill="#34479a">IDENTIFIER</text>
@@ -113,23 +115,6 @@
     <text x="640" y="412" font-size="19" fill="#16204a">Remote roles</text>
   </g>
 
-  <!-- stamp -->
-  <g transform="translate(700 505)">
-    <circle r="82" fill="none" stroke="#3a3fb8" stroke-width="4"/>
-    <circle r="66" fill="none" stroke="#3a3fb8" stroke-width="2"/>
-    <path id="arcTop" d="M-57 0 A57 57 0 0 1 57 0" fill="none"/>
-    <path id="arcBot" d="M-62 8 A62 62 0 0 0 62 8" fill="none"/>
-    <text font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" fill="#3a3fb8" letter-spacing="2">
-      <textPath href="#arcTop" startOffset="50%" text-anchor="middle">VIBECODER</textPath>
-    </text>
-    <text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#3a3fb8" letter-spacing="3">
-      <textPath href="#arcBot" startOffset="50%" text-anchor="middle">APPROVED</textPath>
-    </text>
-    <rect x="-30" y="-24" width="60" height="38" rx="4" fill="none" stroke="#3a3fb8" stroke-width="3"/>
-    <path d="M-40 20 H40 L34 14 H-34 Z" fill="#3a3fb8"/>
-    <text y="2" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#3a3fb8">&lt;/&gt;</text>
-  </g>
-
   <!-- QR-like block (decorative) -->
   <g transform="translate(822 436)">
     <rect width="104" height="104" rx="10" fill="#ffffff"/>
@@ -149,7 +134,24 @@
   <text x="40" y="506" font-family="Arial, Helvetica, sans-serif" font-size="22" font-style="italic" fill="#3a3fb8">Stay in the vibe.</text>
 
   <!-- MRZ -->
-  <rect x="4" y="548" width="952" height="68" rx="0" fill="#ecebf3" opacity="0.9"/>
+  <rect x="4" y="548" width="952" height="68" fill="#ecebf3" opacity="0.9" clip-path="url(#cardClip)"/>
   <text x="36" y="578" font-family="Menlo, Consolas, monospace" font-size="22" fill="#16204a" letter-spacing="1">VC&lt;&lt;KHAKIMOV&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</text>
   <text x="36" y="604" font-family="Menlo, Consolas, monospace" font-size="22" fill="#16204a" letter-spacing="1">20261202&lt;&lt;&lt;&lt;PHP&lt;LARAVEL&lt;GO&lt;FLUTTER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;8</text>
+
+  <!-- stamp (top layer, above MRZ strip) -->
+  <g transform="translate(700 505)">
+    <circle r="82" fill="none" stroke="#3a3fb8" stroke-width="4"/>
+    <circle r="66" fill="none" stroke="#3a3fb8" stroke-width="2"/>
+    <path id="arcTop" d="M-57 0 A57 57 0 0 1 57 0" fill="none"/>
+    <path id="arcBot" d="M-62 8 A62 62 0 0 0 62 8" fill="none"/>
+    <text font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" fill="#3a3fb8" letter-spacing="2">
+      <textPath href="#arcTop" startOffset="50%" text-anchor="middle">VIBECODER</textPath>
+    </text>
+    <text font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#3a3fb8" letter-spacing="3">
+      <textPath href="#arcBot" startOffset="50%" text-anchor="middle">APPROVED</textPath>
+    </text>
+    <rect x="-30" y="-24" width="60" height="38" rx="4" fill="none" stroke="#3a3fb8" stroke-width="3"/>
+    <path d="M-40 20 H40 L34 14 H-34 Z" fill="#3a3fb8"/>
+    <text y="2" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#3a3fb8">&lt;/&gt;</text>
+  </g>
 </svg>
